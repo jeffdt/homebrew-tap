@@ -18,6 +18,11 @@ class Rolomux < Formula
         bind s display-popup -E -B -w 84 -h 60% "exec rolomux"
 
       Then reload tmux and press prefix + s.
+
+      Upgrading to 0.63.0: the "Default mode" setting is gone. If rolomux used
+      to open in Search or Agents for you, add --search or --agents to your
+      bind, e.g. "exec rolomux --search". "Start in focus mode" is gone too;
+      rolomux now opens in the focus state you last left it (toggle with F).
     EOS
   end
 

@@ -1,8 +1,8 @@
 class Rolomux < Formula
   desc "Fast tmux session picker with pinned sessions and a window tree"
   homepage "https://github.com/jeffdt/rolomux"
-  url "https://github.com/jeffdt/rolomux/releases/download/v0.67.0/rolomux-aarch64-apple-darwin"
-  sha256 "caf3d6abc9bc3ba3069787c59948106cf4dfe71f951267d65de79285df4de6cb"
+  url "https://github.com/jeffdt/rolomux/releases/download/v0.67.1/rolomux-aarch64-apple-darwin"
+  sha256 "a0d90e70c3b2bc98ac977858791c18ea5879d060b87354818c7a0669f61af5fc"
   license "MIT"
 
   depends_on arch: :arm64
